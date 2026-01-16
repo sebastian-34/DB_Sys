@@ -11,7 +11,7 @@ values
 (9, 1),
 (16, 7);
 """
-#second time with (2, 7), #third time with whatever
+
 cursor.execute(query)
 conn.commit()
 conn.close()

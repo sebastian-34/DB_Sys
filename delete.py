@@ -5,7 +5,7 @@ conn = sqlite3.connect("points.db")
 cursor = conn.cursor()
 
 query = """
-DELETE FROM points WHERE id > 13
+DELETE FROM points
 ;
 """
 
